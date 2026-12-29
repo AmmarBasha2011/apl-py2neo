@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة py2neo للغة APL
 
 عميل Neo4j. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py2neo`.
